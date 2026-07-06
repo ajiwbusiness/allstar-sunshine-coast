@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allstar-sunshine-coast.pages.dev/sitemap.xml
